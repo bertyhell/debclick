@@ -6,6 +6,8 @@ debclick opens a terminal window and runs `sudo apt install /path/to/file.deb`, 
 
 It works with any desktop (Wayland or X11) that has a terminal emulator. It tries Ptyxis, GNOME Terminal, Console, `xdg-terminal-exec`, Konsole, Xfce Terminal, `x-terminal-emulator` and xterm, in that order.
 
+![debclick running after double-clicking a .deb](docs/screenshot.png)
+
 ## Install
 
 Needs a Rust toolchain ([rustup](https://rustup.rs)).
